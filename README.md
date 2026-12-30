@@ -1,6 +1,6 @@
 # Your Keys Locked Themselves Inside
 
-One sentence from the keys, left in the chipped mug by the door. Built for the make.fun bounty below.
+One sentence from the keys, waiting in the fruit bowl. Built for the make.fun bounty below.
 
 Bounty: https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01
 
